@@ -1,0 +1,18 @@
+# Nextflow execution files
+.nextflow/
+.nextflow.log*
+work/
+
+# Generated workflow results
+results/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.bak
+
+# Environment files
+.env
