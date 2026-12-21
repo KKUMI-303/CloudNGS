@@ -169,10 +169,10 @@ Docker provides isolated software environments for individual workflow processes
 
 ## Installation and Execution
 
-Clone the repository: https://github.com/KKUMI-303/CloudNGS
+Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/KKUMI-303/CloudNGS.git
 cd CloudNGS
 ```
 
