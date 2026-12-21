@@ -5,8 +5,6 @@ process VALIDATE_VCF {
 
     container 'python:3.12-slim'
 
-    cpus 1
-
     publishDir "${params.outdir}/validation", mode: 'copy'
 
     input:

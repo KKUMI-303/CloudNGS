@@ -5,8 +5,6 @@ process SAMTOOLS {
 
     container 'staphb/samtools:1.21'
 
-    cpus 4
-
     publishDir "${params.outdir}/samtools", mode: 'copy'
 
     input:

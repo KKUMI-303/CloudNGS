@@ -5,8 +5,6 @@ process BWA {
 
     container 'staphb/bwa:0.7.17'
 
-    cpus 4
-
     publishDir "${params.outdir}/bwa", mode: 'copy'
 
     input:

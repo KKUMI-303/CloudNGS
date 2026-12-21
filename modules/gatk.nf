@@ -5,8 +5,6 @@ process GATK_HAPLOTYPECALLER {
 
     container 'broadinstitute/gatk:4.6.2.0'
 
-    cpus 4
-
     publishDir "${params.outdir}/gatk", mode: 'copy'
 
     input:

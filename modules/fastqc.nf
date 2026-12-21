@@ -4,8 +4,6 @@ process FASTQC {
 
     container 'quay.io/biocontainers/fastqc:0.12.1--hdfd78af_0'
 
-    cpus 2
-
     publishDir "${params.outdir}/fastqc", mode: 'copy'
 
     input:
